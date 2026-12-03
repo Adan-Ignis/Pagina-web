@@ -1,13 +1,11 @@
 /* Definición de variables de color para los temas */
 :root {
-    /* Contraste 18:1 | Pensado para día y ambientes luminosos */
-    --bg-color: #ededed;
+    /* Contraste 15:1, Real 14.88:1 | Pensado para día y ambientes luminosos */
+    --bg-color: #d9d9d9;
     --text-color: #000000;
-    /* Contraste 15:1, Real 14.88:1 para diferenciarse del cuerpo principal*/
-    /* Pudo haber sido #dadada para un contraste 15.02:1, pero la diferencia
-    respecto del cuerpo principal habria sido menor*/
-    --header-bg: #d9d9d9;
-    --footer-bg: #d9d9d9;
+    /* Contraste 18:1, Real 17.94:1 para diferenciarse del cuerpo principal*/
+    --header-bg: #ededed;
+    --footer-bg: #ededed;
     /* Sin modificar */
     --btn-bg: #e9ecef;
     --btn-text: #222222;
@@ -15,14 +13,12 @@
 }
 
 [data-theme="dark"] {
-    /* Contraste 15:1 | Pensado para noche y ambientes oscuros */
-    --bg-color: #272727;
+    /* Contraste 12:1, Real 11.9:1 | Pensado para noche y ambientes oscuros */
+    --bg-color: #373737;
     --text-color: #ffffff;
-    /* Contraste 18:1, Real 17.93:1 para diferenciarse del cuerpo principal */
-    /* Pudo haber sido #161616 para un contraste 18.1:1, pero la diferencia
-    respecto del cuerpo principal habria sido menor */
-    --header-bg: #171717;
-    --footer-bg: #171717;
+    /* Contraste 15:1, Real 14.94:1 para diferenciarse del cuerpo principal */
+    --header-bg: #272727;
+    --footer-bg: #272727;
     /* Sin modificar */
     --btn-bg: #2d2d2d;
     --btn-text: #f1f3f5;
