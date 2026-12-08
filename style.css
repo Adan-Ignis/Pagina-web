@@ -6,9 +6,10 @@
     /* Contraste 18:1, Real 17.94:1 para diferenciarse del cuerpo principal*/
     --header-bg: #ededed;
     --footer-bg: #ededed;
+    /* Contraste real 11.28:1 | Revisar, usa el color de fondo para el texto */
+    --btn-bg: rgb(0, 0, 207);
+    --btn-text: #d9d9d9;
     /* Sin modificar */
-    --btn-bg: #e9ecef;
-    --btn-text: #222222;
     --border-color: #dee2e6;
 }
 
@@ -19,9 +20,10 @@
     /* Contraste 15:1, Real 14.94:1 para diferenciarse del cuerpo principal */
     --header-bg: #272727;
     --footer-bg: #272727;
+    /* Contraste real 11.09:1 | Revisar, usa el color de fondo para el texto */
+    --btn-bg: #ffff00;
+    --btn-text: #373737;
     /* Sin modificar */
-    --btn-bg: #2d2d2d;
-    --btn-text: #f1f3f5;
     --border-color: #333333;
 }
 
