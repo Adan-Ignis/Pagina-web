@@ -7,7 +7,7 @@
     --header-bg: #ededed;
     --footer-bg: #ededed;
     /* Contraste real 11.28:1 | Revisar, usa el color de fondo para el texto */
-    --btn-bg: rgb(0, 0, 207);
+    --btn-bg: #0000cf;
     --btn-text: #d9d9d9;
     /* Sin modificar */
     --border-color: #dee2e6;
@@ -63,8 +63,8 @@ footer {
 }
 
 button {
-    background-color: var(--button-bg);
-    color: var(--button-text);
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
     border: none;
     padding: 0.5rem 1rem;
     border-radius: 4px;
