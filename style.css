@@ -29,7 +29,11 @@
 
 /* Estilos base */
 body {
+    /* Contornos de dentro a fuera */
+    padding: 0;
+    border: 0;
     margin: 0;
+    /* Sin modificar */
     font-family: system-ui, -apple-system, sans-serif;
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -40,6 +44,11 @@ body {
 }
 
 header {
+    /* Contornos de dentro a fuera */
+    padding: 0;
+    border: 0;
+    margin: 0;
+    /* Sin modificar */
     background-color: var(--header-bg);
     padding: 1rem 2rem;
     display: flex;
@@ -49,6 +58,11 @@ header {
 }
 
 main {
+    /* Contornos de dentro a fuera */
+    padding: 0;
+    border: 0;
+    margin: 0;
+    /* Sin modificar */
     flex: 1;
     padding: 2rem;
     max-width: 800px;
@@ -56,6 +70,11 @@ main {
 }
 
 footer {
+    /* Contornos de dentro a fuera */
+    padding: 0;
+    border: 0;
+    margin: 0;
+    /* Sin modificar */
     background-color: var(--footer-bg);
     text-align: center;
     padding: 1rem;
