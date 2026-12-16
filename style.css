@@ -27,6 +27,11 @@
     --border-color: #333333;
 }
 
+/* Texto 1.5rem = 24px | Tamaño adecuado para una lectura comoda */
+p {
+    font-size: 1.5rem;
+}
+
 /* Estilos base */
 body {
     /* Contornos de dentro a fuera */
