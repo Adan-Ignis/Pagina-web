@@ -13,7 +13,7 @@ async function cargarComponente(selector, ruta) {
 
 document.addEventListener("DOMContentLoaded", async () => {
     await Promise.all([
-        cargarComponente("#header-placeholder", "/components/header.html"),
-        cargarComponente("#footer-placeholder", "/components/footer.html")
+        cargarComponente("#header-placeholder", "../components/header.html"),
+        cargarComponente("#footer-placeholder", "../components/footer.html")
     ]);
 });
